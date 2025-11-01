@@ -1,0 +1,33 @@
+﻿using System;
+using System.Linq;
+
+namespace ConsoleApp9
+{
+    public class DoctorService
+    {
+        private Doctor[] _doctors;
+        public DoctorService(Doctor[] doctors)
+        {
+            _doctors = doctors ?? Array.Empty<Doctor>();
+        }
+
+        public Doctor[] GetAll() => _doctors;
+
+        public Doctor[] SearchByFullName(string term)
+        {
+            if (string.IsNullOrWhiteSpace(term)) return Array.Empty<Doctor>();
+            return _doctors.Where(d => d.FullName != null && d.FullName.Contains(term, StringComparison.OrdinalIgnoreCase)).ToArray();
+        }
+
+        public Doctor[] SortByAge()
+        {
+            return _doctors.OrderBy(d => d.Age).ToArray();
+        }
+
+        public double GetAverageByAge()
+        {
+            if (_doctors.Length == 0) return 0;
+            return _doctors.Average(d => d.Age);
+        }
+    }
+}

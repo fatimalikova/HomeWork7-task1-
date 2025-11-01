@@ -1,0 +1,10 @@
+﻿namespace ConsoleApp9
+{
+    public class Doctor
+    {
+        public string FullName;
+        public int Age;
+        public string Email;
+        public string Address;
+    }
+}

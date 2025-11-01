@@ -1,0 +1,195 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|c:\\users\\fmeli\\onedrive\\desktop\\consoleapp9\\consoleapp9\\consoleapp9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|solutionrelative:consoleapp9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|c:\\users\\fmeli\\onedrive\\desktop\\consoleapp9\\consoleapp9\\consoleapp9\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|solutionrelative:consoleapp9\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|c:\\users\\fmeli\\onedrive\\desktop\\consoleapp9\\consoleapp9\\consoleapp9\\calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|solutionrelative:consoleapp9\\calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|c:\\users\\fmeli\\onedrive\\desktop\\consoleapp9\\consoleapp9\\consoleapp9\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|solutionrelative:consoleapp9\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|c:\\users\\fmeli\\onedrive\\desktop\\consoleapp9\\consoleapp9\\consoleapp9\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|solutionrelative:consoleapp9\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|c:\\users\\fmeli\\onedrive\\desktop\\consoleapp9\\consoleapp9\\consoleapp9\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|solutionrelative:consoleapp9\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|c:\\users\\fmeli\\onedrive\\desktop\\consoleapp9\\consoleapp9\\consoleapp9\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|solutionrelative:consoleapp9\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|c:\\users\\fmeli\\onedrive\\desktop\\consoleapp9\\consoleapp9\\consoleapp9\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|solutionrelative:consoleapp9\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|c:\\users\\fmeli\\onedrive\\desktop\\consoleapp9\\consoleapp9\\consoleapp9\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|solutionrelative:consoleapp9\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|c:\\users\\fmeli\\onedrive\\desktop\\consoleapp9\\consoleapp9\\consoleapp9\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{266812B0-635C-4E90-AE97-4C7AD02A89B6}|ConsoleApp9\\ConsoleApp9.csproj|solutionrelative:consoleapp9\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DoctorService.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\DoctorService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp9\\DoctorService.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\DoctorService.cs",
+              "RelativeToolTip": "ConsoleApp9\\DoctorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T02:41:53.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\Doctor.cs",
+              "RelativeDocumentMoniker": "ConsoleApp9\\Doctor.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\Doctor.cs",
+              "RelativeToolTip": "ConsoleApp9\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T02:41:34.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\ProductService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp9\\ProductService.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\ProductService.cs",
+              "RelativeToolTip": "ConsoleApp9\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T13:45:56.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\Product.cs",
+              "RelativeDocumentMoniker": "ConsoleApp9\\Product.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\Product.cs",
+              "RelativeToolTip": "ConsoleApp9\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T13:45:50.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\Person.cs",
+              "RelativeDocumentMoniker": "ConsoleApp9\\Person.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\Person.cs",
+              "RelativeToolTip": "ConsoleApp9\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T13:45:41.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Calculation.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\Calculation.cs",
+              "RelativeDocumentMoniker": "ConsoleApp9\\Calculation.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\Calculation.cs",
+              "RelativeToolTip": "ConsoleApp9\\Calculation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T13:45:26.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp9\\Program.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\Program.cs",
+              "RelativeToolTip": "ConsoleApp9\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T13:42:48.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\User.cs",
+              "RelativeDocumentMoniker": "ConsoleApp9\\User.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\User.cs",
+              "RelativeToolTip": "ConsoleApp9\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T13:45:33.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\Student.cs",
+              "RelativeDocumentMoniker": "ConsoleApp9\\Student.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\Student.cs",
+              "RelativeToolTip": "ConsoleApp9\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T13:45:44.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Shape.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\Shape.cs",
+              "RelativeDocumentMoniker": "ConsoleApp9\\Shape.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp9\\ConsoleApp9\\ConsoleApp9\\Shape.cs",
+              "RelativeToolTip": "ConsoleApp9\\Shape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T13:45:48.572Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
